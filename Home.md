@@ -8,7 +8,7 @@ En el repositorio hay varios ejemplos de utilización de CMSIS-RTOS V2 (2.1.3) p
 
 **Tabla de contenido:**
 
-- [Prerequisites](#Prerequsitos)
+- [Prerequisites](#Prerequisitos)
 - [Get started](#Comienzo)
 - [Images](#images)
   - [`.images` directory](#images-directory)
@@ -20,7 +20,7 @@ En el repositorio hay varios ejemplos de utilización de CMSIS-RTOS V2 (2.1.3) p
   - ["Markdown All in One" extension](#markdown-all-in-one-extension)
   - ["markdownlint" extension](#markdownlint-extension)
 
-## Prerequisites
+## Prerequisitos
 
 - Keil microvision instalado
 - Liencia UPM activada
