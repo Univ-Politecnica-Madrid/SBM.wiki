@@ -27,7 +27,7 @@ En el repositorio hay varios ejemplos de utilización de CMSIS-RTOS V2 (2.1.3) p
 
 ## Comienzo
 
-Download this repository to your local machine:
+Descarga el repositorio a tu maquina local:
 
 ```shell
 https://github.com/mruizglz/SBM.git
